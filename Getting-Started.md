@@ -1,4 +1,8 @@
-### This section is a comprehensive overview of how to pull this repository and install the necessary packages. Ideally, by the conclusion of my ramblings the reader will have properly initialized the system environment and set up their parameters file. NOTE: author assumes that the reader has installed [Anaconda](https://www.anaconda.com/download) for their system. 
+#### Editor's Note
+
+This page is a comprehensive overview of how to pull this repository and install the necessary packages. Ideally, by the conclusion of my ramblings the reader will have properly initialized the system environment and set up their parameters file. 
+
+#### 0. Install [Anaconda](https://www.anaconda.com/download)
 
 #### 1. Cloning the repository
 Yes, you must indeed have the code saved locally in order to run the GUI locally. After navigating to your preferred (local) directory, type the following in a terminal window to pull all files from my repository: 
