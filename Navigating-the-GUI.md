@@ -40,7 +40,7 @@ Troubleshooting Tips <br>
 * If you would like to change a certain parameter but not the rectangle, you need only to insert the desired parameter value in the companion textbox and click "Sonify" again. 
 * If you have encountered a problem where certain red marks or lines on the canvas are not disappearing, you can click the "Enter/Refresh" button located in the "File Browser" widget to re-load the FITS image. 
 
-#### 3. Parameters, you say?
+#### 3. Sonification parameters, you say?
 
 There are an array of options that will manipulate your sonification file, primarily for aesthetics but also to potentially magnify on subtleties in your galaxy's structure (this rule more applies to those who are not using w1 or w3 postage stamps, as such structures are sparse for all but the most luminous galactic behemoths of the cosmos -- that is, galaxies at these longer wavelengths more often resemble pudgy little fuzzballs, like a limbless Chewbacca). 
 
