@@ -50,8 +50,8 @@ When playing the MIDI audio in the GUI, I noticed that the volume was quite low.
 `        subprocess.call(['fluidsynth', '-ni', self.sound_font, midi_file, '-F', audio_file, '-r',` <br>
 `        str(self.sample_rate), '-g', str(gain)])` <br>
 `    def play_midi(self, midi_file):` <br>
-`        subprocess.call(['fluidsynth', '-i', self.sound_font, midi_file, '-r', str(self.sample_rate, '-g',
-         str(gain))])` <br>
+`        subprocess.call(['fluidsynth', '-i', self.sound_font, midi_file, '-r', str(self.sample_rate), '-g',
+         str(gain)])` <br>
 
 Not all of these lines are edited; I simply included them for context.
 
