@@ -7,7 +7,7 @@ This page is a comprehensive overview of how to pull this repository and install
 #### 1. Cloning the repository
 Yes, you must indeed have the code saved locally in order to run the GUI locally. After navigating to your preferred (local) directory, type the following in a terminal window to pull all files from my repository: 
 
-`git clone https://github.com/Kyssuber/midichlorians.git`
+`git clone https://github.com/gammaspire/midichlorians.git`
 
 #### 2. Set up virtual environment
 
