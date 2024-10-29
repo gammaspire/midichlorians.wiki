@@ -21,7 +21,7 @@ Now that you are in your new virtual environment, which you have hopefully named
 `conda install pip` <br>
 `pip install -r requirements.txt`
 
-In the event that a package does not successfully install or a package cannot be found/imported when trying to run the main GUI code, such as with fluidsynth (I do type from experience...), you can try to install it manually using conda-forge:
+In the event that a package does not successfully install or a package cannot be found/imported when trying to save a .wav file, such as with fluidsynth (I do type from experience...), you can try to install it manually using conda-forge:
 
 `conda install -c conda-forge fluidsynth`
 
