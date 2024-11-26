@@ -48,13 +48,13 @@ In the "Parameters" frame, you will find the following:
 
 1. **Note Inversion**: Do you prefer the lowest notes to correspond to the highest pixel values, and vise versa? If so, then check this box to change the default high-to-high and low-to-low scheme. 
 
-2. **yscale**: A parameter which scales the midi notes; appears to affect how quickly or slowly note changes occur. For instance, if 10 is C, will 14 be D or E? Or F?! Or just C?
+2. **yscale**: A parameter which scales the midi notes; affects how quickly or slowly note changes occur. For instance, if 10 is C, will 14 be D or E? Or F?! Or just C? The note assignment goes like note = (normalized mean flux)$^{yscale}$.
 
 3. **Min, Max Velocity**: The minimum and maximum volume, respectively, of notes. The lowest minimum is 0 (no sound), and the highest maximum is 127 (loud, powerful, punctuating).
 
 4. **BPM**: Beats per minute; affects the tempo of sound, or the amount of time between two successive notes.
 
-5. **xmin, xmax**: This textbox will just display the range of x-values which the program is sonifying. If you draw a rectangle from x=10 to x=40, then those min and max x-values will show in this here box. Trying to type new inputs will o na-da.
+5. **xmin, xmax**: This textbox will just display the range of x-values which the program is sonifying. If you draw a rectangle from x=10 to x=40, then those min and max x-values will show in this here box. Trying to type new inputs will do na-da.
 
 6. **Key Signature**: Sort of self-explanatory. For the unaffiliated (e.g., me), signatures effectively dictate what notes are played. Some might include F, others F#, etc. 
 
