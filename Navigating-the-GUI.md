@@ -33,16 +33,16 @@ Then, if you are all set, navigate to the "Parameters" frame and click "Sonify."
 
 The default direction of the pixel strips is from left to right, so the notes played will also go from the left of the galaxy to the right. These strips are 1D pixel arrays spanning the _height_ of the rectangle, with as many strips as there are pixels spanning the rectangle's _length_. The code then calculates the mean pixel value of these strips, and places them in a new array to be mapped onto MIDI notes (and eventually a key signature). 
 
-In lieu of a real-time sweeping animation of a line passing through the rectangle in synchrony with the notes being played, I added a checkbox feature which allows the user to listen to a single note corresponding to a single line of pixels within this rectangle. If you check the box located below the galaxy display and then left-click within the rectangle you drew on the canvas, you will plot a single line and hear its corresponding MIDI note. Note that you MUST have clicked the "Sonify" button first in order to both create and listen to the lines.
+Once the user clicks "Sonify," a real-time sweeping animation of a line passing through the rectangle in synchrony with the notes being played will occur. There is also a checkbox feature which allows the user to listen to a single note corresponding to a single line of pixels within this rectangle. If you check the box located below the galaxy display and then left-click within the rectangle you drew on the canvas, you will plot a single line and hear its corresponding MIDI note. Note that you MUST have clicked the "Sonify" button first in order to both create and listen to the lines.
 
 Troubleshooting Tips <br>
 * If you would like to change the rectangle but only seem to be able to create lines, that would be because you must uncheck the "Switch to lines" checkbox. The left-click setting within the canvas will then revert to the rectangle fun with which you started.
 * If you would like to change a certain parameter but not the rectangle, you need only to insert the desired parameter value in the companion textbox and click "Sonify" again. 
 * If you have encountered a problem where certain red marks or lines on the canvas are not disappearing, you can click the "Enter/Refresh" button located in the "File Browser" widget to re-load the FITS image. 
 
-#### 3. Sonification parameters, you say?
+#### 3. Sonification parameters
 
-There are an array of options that will manipulate your sonification file, primarily for aesthetics but also to potentially magnify on subtleties in your galaxy's structure (this rule more applies to those who are not using w1 or w3 postage stamps, as such structures are sparse for all but the most luminous galactic behemoths of the cosmos -- that is, galaxies at these longer wavelengths more often resemble pudgy little fuzzballs, like a limbless Chewbacca). 
+There is an array of options that will manipulate your sonification file, primarily for aesthetics but also to potentially magnify on subtleties in your galaxy's structure. Note this second rule more applies to those who are using well-resolved images, as such structures are sparse for all but the most luminous galactic behemoths of the cosmos -- there is no use seeking spiral arms or bars in galaxies resembling pudgy little fuzzballs, like a limbless Ewok. 
 
 In the "Parameters" frame, you will find the following:
 
@@ -70,10 +70,12 @@ In fact, you need only press a button!
 
 What that button does, though, requires a brief discussion. Once you click the "Save as WAV" button, located around the upper-center of the GUI, your **most recent** sonification MIDI file will be converted to a WAV file. This process incorporates your soundfont (e.g., I use pkmngba.sf2), so the output may not sound identical to the MIDI notes played upon clicking "Sonify" in terms of instrument choice. 
 
-This .wav file, along with the companion .mid file, will appear in the "saved_wavfiles" directory which is part of the git pull package. The filename is a bit tricky. The current naming convention I use for FITS files is such that the galaxy name appears first, followed by a -, followed by the wavelength band, followed by a -, followed by some additional information. The code will parse the filename with the - as a delimiter, so I assign the first two elements, the galaxy name and band, to be part of the saved .wav name. DEPENDING ON YOUR FILENAMING CONVENTION, your saved filenames will be a bit nonsensical.
+This .wav file, along with the companion .mid file, will appear in the "saved_wavfiles" directory which is part of the git pull package. The filename is a bit tricky. The current naming convention I use for FITS files is such that the galaxy name appears first, followed by a -, followed by the wavelength band, followed by a -, followed by some additional information. The code will parse the filename with the - as a delimiter, so I assign the first two elements, the galaxy name and band, to be part of the saved .wav name. DEPENDING ON YOUR FILENAMING CONVENTION, your saved filenames might not be informative.
 
 #### 5. Generating an MP4 File
 
-Same as .wav file; output will be a sliding rectangular bar tracing, from left to right, the midi note values. This tracing should be calibrated with the sound of the note playing. Both an .mp4 and a concat.mp4 file will appear in the relevant folder (which is set up by default to be in the same directory as the collection of heehaw that you git pulled from my repository). The concat.mp4 file contains the version with audio.
+Follow the same general procedure as with saving a .wav file. The output will be a .mp4 with a few components: the upper panel will show the MIDI notes to be played, with a red highlighting circle tracing each note as it is played; while the bottom panel, displaying the original image, will have a sweeping bar tracing the sonified region in sync with the highlighted circle. This tracing should then be approximately calibrated with the audio overlay. A *concat.mp4 file comprising this composition will appear in the relevant folder (which is set up by default to be in the same directory as the collection of heehaw that you git pulled from my repository).
 
-I have elected to include both .mp4 files with- and without- audio the concat files in case the user wishes to concatenate them on their own, perhaps with the intention of better aligning audio and video.
+I provide an example screenshot below of galaxy VFID6593 from our Virgo Filament Survey.
+
+<img width="1259" alt="Screenshot 2024-11-21 at 12 56 25 PM" src="https://github.com/user-attachments/assets/db0b750f-a4cc-4bbf-811d-fe486807bfd2">
