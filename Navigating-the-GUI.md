@@ -6,9 +6,9 @@ So, you have successfully executed the main script and opened the GUI. I heartil
 
 If sonification is to be done, the user must upload a FITS file.
 
-The "File Browser" frame is located at the top right of the GUI. You can either type the path to the galaxy FITS image, or you can click the "Browse" button. Doing so will open a browsing window, where you can select your desired FITS image and click "Open." The window should then close and the full path to your image will display in the frame's textbox. 
+The "File Browser" frame is located at the top right of the GUI. You can either type the path to the galaxy FITS image, or you can click the "Browse Image" button. Doing so will open a browsing window, where you can select your desired FITS image and click "Open." The window should then close and the full path to your image will display in the frame's textbox. Optionally, the user can also insert a corresponding mask image for the galaxy, with the covered pixels being omitted from the sonification process. Click "Browse Mask" and use the browsing window to navigate to your FITS mask, then click "Open." (NOTE: if at any point you would like to visually confirm that any given set of pixels are masked, you can check the "Show/Hide Mask" box, found in the centrally located "Change Display" widget 
 
-The "Enter/Refresh" button to the right of "Browse" has two functions, the first being to load your FITS image into the main display canvas. The second function is more of a failsafe -- if any glitches transpire while utilizing the drawing tools, then you may click this button in order to clear the canvas of your scribbles and _refresh_ the FITS image.
+The "Load/Refresh Canvas" button underneath has two functions, the first being to load your FITS image into the main display canvas. The second function is more of a failsafe -- if any glitches transpire while utilizing the drawing tools, then you may click this button in order to clear the canvas of your scribbles and _refresh_ the FITS image.
 
 If the display's colormap and/or stretch is not to your liking, there is no need to fret! You might use the vmin, vmax sliders and colormap dropdown menu options in the appropriate frame located around the center of the GUI. Upon selecting any colorscale or sliding the scale any which way, the canvas will automatically update.
 
